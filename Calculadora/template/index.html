@@ -1,0 +1,61 @@
+<!-- A linha abaixo é a declaração do DOCTYPE. -->
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Configuração de caracteres -->
+    <meta charset="UTF-8">
+
+    <!-- Título da página -->
+    <title>Calculadora Científica</title>
+
+    <!-- Ligação com o CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Título principal -->
+    <h1>Calculadora Científica</h1>
+
+    <!-- Área principal da calculadora -->
+    <div id="calculator">
+
+        <!-- Formulário -->
+        <form method="POST">
+
+            <!-- Campo número 1 -->
+            <input type="text" name="num1" placeholder="Primeiro número" required>
+
+            <br>
+
+            <!-- Campo número 2 -->
+            <input type="text" name="num2" placeholder="Segundo número" required>
+
+            <br><br>
+
+            <!-- Botões de operação -->
+            <button type="submit" name="operacao" value="+">+</button>
+
+            <button type="submit" name="operacao" value="-">-</button>
+
+            <button type="submit" name="operacao" value="*">*</button>
+
+            <button type="submit" name="operacao" value="/">/</button>
+
+        </form>
+
+        <!-- Resultado -->
+        <div id="etapas">
+
+            {{ etapas }}
+
+        </div>
+
+    </div>
+
+</body>
+</html>
